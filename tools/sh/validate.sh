@@ -27,7 +27,7 @@ metadata() {
 		source "$1"
 		printf "%s\n" "$pkgname" "$pkgver" "$pkgrel" "$pkgdesc"
 		printf "%s\n" "${arch[*]}" "${license[*]}" "${depends[*]}"
-		printf "%s\n" "${makedepends[*]}" "${options[*]}"
+		printf "%s\n" "${makedepends[*]}" "${options[*]}" "$url"
 	' bash "$1"
 }
 
